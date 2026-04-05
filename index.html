@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Финансовая империя: Реалистичная версия</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Финансовая империя</h1>
+            <div class="stats">
+                <div>Деньги: <span id="money-counter">10 000</span> руб.</div>
+                <div>Ежемесячный доход: <span id="monthly-income">0</span> руб.</div>
+                <div>Уровень: <span id="level">1</span></div>
+                <div>Опыт: <span id="experience">0</span>/<span id="next-level">1000</span></div>
+            </div>
+        </header>
+
+        <main>
+            <section class="controls">
+                <button id="work-btn" class="btn btn-primary">Работать (100 руб./час)</button>
+                <button id="invest-btn" class="btn btn-secondary">Инвестировать</button>
+            </section>
+
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="stocks">Акции</button>
+                <button class="tab-btn" data-tab="properties">Недвижимость</button>
+                <button class="tab-btn" data-tab="luxury">Предметы роскоши</button>
+                <button class="tab-btn" data-tab="bank">Банковские продукты</button>
+                <button class="tab-btn" data-tab="achievements">Достижения</button>
+                <button class="tab-btn" data-tab="events">События</button>
+            </div>
+
+            <div id="stocks-tab" class="tab-content active">
+                <h2>Фондовый рынок</h2>
+                <div id="stocks-list"></div>
+            </div>
+
+            <div id="properties-tab" class="tab-content">
+                <h2>Недвижимость</h2>
+                <div id="properties-list"></div>
+            </div>
+
+            <div id="luxury-tab" class="tab-content">
+                <h2>Предметы роскоши</h2>
+                <div id="luxury-items-list"></div>
+            </div>
+
+            <div id="bank-tab" class="tab-content">
+                <h2>Банковские продукты</h2>
+                <div id="bank-products-list"></div>
+            </div>
+
+            <div id="achievements-tab" class="tab-content">
+                <h2>Достижения</h2>
+                <div id="achievements-list"></div>
+            </div>
+
+            <div id="events-tab" class="tab-content">
+                <h2>События</h2>
+                <div id="events-list"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
